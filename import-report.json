@@ -1,0 +1,40 @@
+{
+  "may_tinh_xh_tri_thuc": {
+    "imported_count": 88,
+    "source_files": [
+      "CHỦ ĐỀ A - Khối 10.docx",
+      "chu đề A - tin 11.docx",
+      "CHỦ ĐỀ A - Khối 12.docx"
+    ],
+    "needs_review_count": 88
+  },
+  "mang_internet": {
+    "imported_count": 37,
+    "source_files": [
+      "TN - chủ đề B_ Kết nối mạng - tin học 10 - 12.docx"
+    ],
+    "needs_review_count": 37
+  },
+  "co_so_du_lieu": {
+    "imported_count": 83,
+    "source_files": [
+      "Chủ đề C - Tổ chức luu tru và khai thac thông tin trên internet - tin 11.docx",
+      "Chủ đề F - CSDL - tin 11.docx"
+    ],
+    "needs_review_count": 83
+  },
+  "dao_duc_so": {
+    "imported_count": 60,
+    "source_files": [
+      "CHỦ ĐỀ D - ĐẠO ĐỨC PHÁP LUẬT VÀ VĂN HOÁ TRONG MT SỐ.docx"
+    ],
+    "needs_review_count": 60
+  },
+  "huong_nghiep": {
+    "imported_count": 52,
+    "source_files": [
+      "TN - CHU DE G - HUONG NGHIEP VOI TIN HOC 10-11-12(1).docx"
+    ],
+    "needs_review_count": 52
+  }
+}

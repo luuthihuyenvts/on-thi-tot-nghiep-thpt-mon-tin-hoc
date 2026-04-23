@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tri Thức Số - Ôn thi tốt nghiệp THPT môn Tin học</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    header {
+      background-color: lightblue;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav" >
+    <a class="logo" href="index.html">
+      <div class="logo-badge">TS</div>
+      <div>
+        <div>Tri Thức Số</div>
+        <div class="small" >
+          <p style="color: darkred; font-family:tahoma;">Ôn thi tốt nghiệp THPT môn Tin học</p></div>
+      </div>
+    </a>
+    <button class="btn ghost menu-toggle" type="button">☰ Menu</button>
+    <nav class="nav-links">
+      <a href="#trang-chu">Trang chủ</a>
+      <a href="#7-chu-de">Ôn tập theo chủ đề</a>
+    <!--  <a href="#nguon">Nguồn học liệu</a> -->
+      <a href="luyen-thi.html">Luyện trắc nghiệm</a>
+      <a href="thi-thu.html">Thi thử</a>
+      <a href="#hoi-dap">AI hỗ trợ học tập</a>
+      <a href="giao-vien-quan-tri.html">Giáo viên / Quản trị</a>
+    </nav>
+  </div>
+</header>
+<section class="hero" id="trang-chu">
+  <div class="container hero-grid">
+    <div>
+     
+      <h1>Website ôn thi tốt nghiệp THPT môn Tin học</h1>
+      <p>Hệ thống ôn tập theo 7 chủ đề trọng tâm, có video bài giảng, tóm tắt kiến thức, sơ đồ tư duy, luyện trắc nghiệm, đề thi thử, thống kê kết quả và khu vực hỏi đáp hỗ trợ học sinh.</p>
+       <span class="badge" >Dễ học – Dễ luyện – Dễ tra cứu – Có tương tác</span>
+      <div class="hero-actions">
+        <a class="btn" href="#7-chu-de">Khám phá 7 chủ đề</a>
+        <a class="btn alt" href="luyen-thi.html">Luyện theo chủ đề</a>
+        <a class="btn ghost" href="thi-thu.html">Thi thử</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>7</strong><span>Chủ đề chính thức</span></div>
+        <div><strong>21</strong><span>Bài học gợi ý</span></div>
+        <div><strong id="bankQuestionCount">0</strong><span>Câu hỏi trong ngân hàng</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Mục tiêu website</h3>
+      <ul class="feature-list">
+        <li>Ôn 7 chủ đề trọng tâm môn Tin học THPT</li>
+        <li>Học lý thuyết ngắn gọn, dễ nhớ</li>
+        <li>Luyện trắc nghiệm theo chủ đề, xem đáp án ngay</li>
+        <li>Trang thi thử</li>
+        <li>Có chatbot hoặc khu vực hỏi đáp hỗ trợ.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!--
+<section id="nguon">
+  <div class="container">
+    <div class="section-title">
+      <h2>Nguồn học liệu đã dùng để build bản này</h2>
+      <p>Web được hiệu chỉnh theo khung chương trình và tổng hợp câu hỏi từ các đề bạn tải lên.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><h3>Khung chủ đề chính thức</h3><p>Lấy theo <b>Chương trình môn Tin học GDPT 2018</b> với 7 chủ đề cốt lõi A đến G.</p></div>
+      <div class="card"><h3>Nguồn câu hỏi</h3><p>Tổng hợp từ đề ma trận của Bộ, bộ 20 đề thi thử, cùng các đề của Tuyên Quang, Hà Nội, Hà Tĩnh, An Giang, Ninh Bình, Nghệ An và các tài liệu chủ đề.</p></div>
+      <div class="card"><h3>Cấu trúc đề thi</h3><p>Thi thử giữ đúng mẫu: <b>24 câu trắc nghiệm + 6 câu đúng/sai</b>, thời gian 50 phút, có chấm điểm tự động.</p></div>
+    </div>
+  </div>
+</section>
+-->
+<section id="7-chu-de">
+  <div class="container">
+    <div class="section-title">
+      <h2>7 Chủ đề trọng tâm</h2>
+      <p>Mỗi chủ đề có cùng cấu trúc: giới thiệu, mục tiêu cần đạt, lý thuyết trọng tâm, ví dụ minh họa, ghi nhớ nhanh, câu hỏi trắc nghiệm, bài luyện tập và đáp án giải thích.</p>
+<div class="search-bar">
+      <input id="subjectSearch" type="text" placeholder="Tìm nhanh bài học, chủ đề, từ khóa...">
+      <select id="subjectFilter">
+        <option value="all">Tất cả nhóm</option>
+        <option value="10">Nền tảng lớp 10</option>
+        <option value="11">Nâng cao lớp 11</option>
+        <option value="12">Ôn trọng tâm lớp 12</option>
+      </select>
+    </div>
+    </div>
+    <div class="subject-grid"><article class="subject-card">
+  <div class="top">
+    <div>
+      <span class="tag">Chủ đề A</span>
+      <h3>Máy tính và xã hội tri thức</h3>
+    </div>
+    <a class="btn ghost" href="chu-de-may-tinh-xa-hoi.html">Mở chủ đề</a>
+  </div>
+  <p>Tin học và xử lí thông tin, hệ điều hành, phần mềm ứng dụng và giới thiệu Trí tuệ nhân tạo.</p>
+  <ul>
+    <li>3 bài học có video</li>
+    <li>Tóm tắt kiến thức trọng tâm</li>
+    <li>Bài tập luyện theo chủ đề</li>
+    <li>Nút mở luyện 20 câu</li>
+  </ul>
+</article>
+<article class="subject-card">
+  <div class="top">
+    <div>
+      <span class="tag">Chủ đề B</span>
+      <h3>Mạng máy tính và Internet</h3>
+    </div>
+    <a class="btn ghost" href="chu-de-mang-internet.html">Mở chủ đề</a>
+  </div>
+  <p>Internet hôm nay và ngày mai, kết nối mạng, giao thức mạng và phác thảo thiết kế mạng máy tính.</p>
+  <ul>
+    <li>3 bài học có video</li>
+    <li>Tóm tắt kiến thức trọng tâm</li>
+    <li>Bài tập luyện theo chủ đề</li>
+    <li>Nút mở luyện 20 câu</li>
+  </ul>
+</article>
+<article class="subject-card">
+  <div class="top">
+    <div>
+      <span class="tag">Chủ đề C</span>
+      <h3>Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin</h3>
+    </div>
+    <a class="btn ghost" href="chu-de-csdl-tu-luan.html">Mở chủ đề</a>
+  </div>
+  <p>Tìm kiếm và trao đổi thông tin trên mạng, lưu trữ dữ liệu số và những kiến thức CSDL hay gặp trong đề thi.</p>
+  <ul>
+    <li>3 bài học có video</li>
+    <li>Tóm tắt kiến thức trọng tâm</li>
+    <li>Bài tập luyện theo chủ đề</li>
+    <li>Nút mở luyện 20 câu</li>
+  </ul>
+</article>
+<article class="subject-card">
+  <div class="top">
+    <div>
+      <span class="tag">Chủ đề D</span>
+      <h3>Đạo đức, pháp luật và văn hoá trong môi trường số</h3>
+    </div>
+    <a class="btn ghost" href="chu-de-dao-duc-phap-luat.html">Mở chủ đề</a>
+  </div>
+  <p>Nghĩa vụ tuân thủ pháp lí, ứng xử văn hoá và an toàn trên mạng, gìn giữ tính nhân văn trong thế giới ảo.</p>
+  <ul>
+    <li>3 bài học có video</li>
+    <li>Tóm tắt kiến thức trọng tâm</li>
+    <li>Bài tập luyện theo chủ đề</li>
+    <li>Nút mở luyện 20 câu</li>
+  </ul>
+</article>
+<article class="subject-card">
+  <div class="top">
+    <div>
+      <span class="tag">Chủ đề E</span>
+      <h3>Ứng dụng tin học</h3>
+    </div>
+    <a class="btn ghost" href="chu-de-ung-dung-tin-hoc.html">Mở chủ đề</a>
+  </div>
+  <p>Phần mềm thiết kế đồ hoạ, chỉnh sửa ảnh và làm video, thực hành sử dụng phần mềm tạo trang web.</p>
+  <ul>
+    <li>3 bài học có video</li>
+    <li>Tóm tắt kiến thức trọng tâm</li>
+    <li>Bài tập luyện theo chủ đề</li>
+    <li>Nút mở luyện 20 câu</li>
+  </ul>
+</article>
+<article class="subject-card">
+  <div class="top">
+    <div>
+      <span class="tag">Chủ đề F</span>
+      <h3>Giải quyết vấn đề với sự trợ giúp của máy tính</h3>
+    </div>
+    <a class="btn ghost" href="chu-de-giai-quyet-van-de.html">Mở chủ đề</a>
+  </div>
+  <p>Lập trình cơ bản, thuật toán, biến, rẽ nhánh, lặp, hàm và những nội dung nền về giải quyết vấn đề bằng máy tính.</p>
+  <ul>
+    <li>3 bài học có video</li>
+    <li>Tóm tắt kiến thức trọng tâm</li>
+    <li>Bài tập luyện theo chủ đề</li>
+    <li>Nút mở luyện 20 câu</li>
+  </ul>
+</article>
+<article class="subject-card">
+  <div class="top">
+    <div>
+      <span class="tag">Chủ đề G</span>
+      <h3>Hướng nghiệp với tin học</h3>
+    </div>
+    <a class="btn ghost" href="chu-de-huong-nghiep.html">Mở chủ đề</a>
+  </div>
+  <p>Giới thiệu nhóm nghề thiết kế và lập trình, nghề quản trị – dịch vụ, cùng các cơ hội học tập và việc làm trong lĩnh vực Tin học.</p>
+  <ul>
+    <li>3 bài học có video</li>
+    <li>Tóm tắt kiến thức trọng tâm</li>
+    <li>Bài tập luyện theo chủ đề</li>
+    <li>Nút mở luyện 20 câu</li>
+  </ul>
+</article></div>
+  </div>
+</section>
+<section id="lo-trinh">
+  <div class="container">
+    <div class="section-title">
+      <h2>Lộ trình học gợi ý</h2>
+      <p>Thiết kế theo đúng nhịp ôn thi: học một bài, đọc tóm tắt, luyện câu hỏi theo chủ đề, sau đó chuyển sang thi thử tổng hợp.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><h3>Bước 1. Học theo chủ đề</h3><p>Vào chủ đề còn yếu, xem video và đọc phần tóm tắt kiến thức trọng tâm.</p></div>
+      <div class="card"><h3>Bước 2. Luyện theo chủ đề</h3><p>Làm bài luyện để kiểm tra mức độ nhớ kiến thức và xem giải thích sau mỗi câu.</p></div>
+      <div class="card"><h3>Bước 3. Thi thử tổng hợp</h3><p>Vào trang thi thử để làm đề chuẩn 24 + 6 trong 50 phút như thi thật.</p></div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Lối đi nhanh</h2>
+      <p>Phù hợp để dùng ngay cho học sinh hoặc tiếp tục mở rộng ngân hàng câu hỏi sau này.</p>
+    </div>
+    <div class="cards">
+      <a class="card" href="luyen-thi.html"><h3>Luyện trắc nghiệm</h3><p>Chọn từng chủ đề và tạo bài luyện ngẫu nhiên từ ngân hàng câu hỏi.</p></a>
+      <a class="card" href="thi-thu.html"><h3>Thi thử 24 + 6</h3><p>Làm đề tổng hợp có đồng hồ đếm giờ, chấm điểm tự động và xem lại lời giải.</p></a>
+      <a class="card" href="giao-vien-quan-tri.html"><h3>Giáo viên / Quản trị</h3><p>Khu mô phỏng quản trị nội dung ôn thi, câu hỏi và học liệu.</p></a>
+    </div>
+  </div>
+</section>
+
+<section id="hoi-dap">
+  <div class="container">
+    <div class="section-title">
+      <h2>🤖 AI hỗ trợ học tập</h2>
+      <p>Hỏi nhanh lý thuyết, xin giải thích đáp án, ôn theo từng chủ đề, hoặc nhờ gợi ý câu hỏi từ ngân hàng có sẵn trong web.</p>
+    </div>
+    <div class="chat-wrap">
+      <div class="panel">
+        <h3>Trợ lý ôn thi môn Tin học</h3>
+        <p class="small">Gợi ý câu hỏi mẫu:</p>
+        <div class="chip-row">
+          <button class="chip ask-chip" type="button" data-prompt="Giải thích giúp em HTML khác CSS như thế nào?">HTML khác CSS thế nào?</button>
+          <button class="chip ask-chip" type="button" data-prompt="Ôn nhanh chủ đề C cho em">Ôn nhanh chủ đề C</button>
+          <button class="chip ask-chip" type="button" data-prompt="Cho em 3 câu hỏi về cơ sở dữ liệu">3 câu hỏi về CSDL</button>
+          <button class="chip ask-chip" type="button" data-prompt="Giải thích đáp án câu về khóa chính">Giải thích về khóa chính</button>
+        </div>
+        <div id="chatWindow" class="chat-window" aria-live="polite"></div>
+        <div class="chat-controls">
+          <input id="chatInput" type="text" placeholder="Nhập câu hỏi: hỏi lý thuyết, xin giải thích đáp án, hoặc ôn theo chủ đề...">
+          <button id="sendChat" class="btn" type="button">Gửi</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>AI có thể hỗ trợ gì?</h3>
+        <ul class="feature-list">
+          <li>Tóm tắt nhanh kiến thức theo từng chủ đề A đến G.</li>
+          <li>Tìm câu gần đúng trong ngân hàng câu hỏi và gợi ý đáp án, giải thích.</li>
+          <li>Đưa ra 3 câu ôn tập ngẫu nhiên theo chủ đề hoặc từ khóa.</li>
+          <li>Gợi ý lộ trình ôn khi em chưa biết bắt đầu từ đâu.</li>
+        </ul>
+        <div class="result" id="aiStatus">Đã kích hoạt chế độ trợ lý học tập nội bộ của website.</div>
+      </div>
+    </div>
+  </div>
+</section>
+<script src="question-bank.js"></script>
+<script src="subjects-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

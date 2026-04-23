@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chủ đề 5: Cơ sở dữ liệu - Tri Thức Số</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html"><div class="logo-badge">TS</div><div><div>Tri Thức Số</div><div class="small">Chủ đề 5: Cơ sở dữ liệu</div></div></a>
+    <nav class="nav-links show">
+      <a href="index.html">Trang chủ</a>
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#video">Video</a>
+      <a href="#tom-tat">Tóm tắt</a>
+      <a href="#so-do">Sơ đồ tư duy</a>
+      <a href="#cau-hoi">Câu hỏi</a>
+      <a href="#upload">Tải Word</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="gioi-thieu">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">Nâng cao lớp 11</span>
+      <h1>Chủ đề 5: Cơ sở dữ liệu</h1>
+      <p>Chuyên đề giúp học sinh hiểu khái niệm cơ sở dữ liệu, bảng, trường, bản ghi, khóa và các thao tác khai thác dữ liệu.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#video">Xem video theo bài</a>
+        <a class="btn alt" href="#cau-hoi">Luyện nhanh</a>
+        <a class="btn ghost" href="luyen-thi.html?mode=topic&topic=co_so_du_lieu&count=20&time=20">Luyện 20 câu chủ đề này</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Mục tiêu cần đạt</h3>
+      <ul class="feature-list">
+        <li>Hiểu cấu trúc cơ bản của một cơ sở dữ liệu.</li><li>Biết vai trò của khóa chính và truy vấn.</li><li>Vận dụng vào các ví dụ quen thuộc như quản lí học sinh hoặc bán hàng.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="video">
+  <div class="container">
+    <div class="section-title"><h2>Video hệ thống kiến thức theo từng bài</h2><p>Bạn có thể thay các khung dưới đây bằng video YouTube hoặc Google Drive thật của mình.</p></div>
+    <div class="video-grid">
+      <div class="video-box">
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube-nocookie.com/embed/ulEiwwTD72c" title="SQL – Ngôn ngữ truy vấn có cấu trúc" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <h3>SQL – Ngôn ngữ truy vấn có cấu trúc</h3>
+          <p>Video Tin học 11 về SQL và truy vấn dữ liệu.</p>
+        </div>
+      </div>
+      <div class="video-box">
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube-nocookie.com/embed/GDVNkenmIHU" title="Tự học Database và SQL cơ bản" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <h3>Tự học Database và SQL cơ bản</h3>
+          <p>Tổng quan nhanh về cơ sở dữ liệu và SQL.</p>
+        </div>
+      </div>
+      <div class="video-box">
+        <div class="embed-wrap">
+          <iframe src="https://www.youtube-nocookie.com/embed/G6Xat8vB3jo" title="Thiết kế cơ sở dữ liệu quản lý sinh viên" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <h3>Thiết kế cơ sở dữ liệu quản lý sinh viên</h3>
+          <p>Ví dụ thực tế giúp học sinh dễ hình dung.</p>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section id="tom-tat">
+  <div class="container">
+    <div class="section-title"><h2>Tóm tắt kiến thức</h2><p>Phần này giúp học sinh ôn nhanh, nhớ ý chính và tra cứu trước khi luyện đề.</p></div>
+    <div class="cards">
+      <div class="card">
+        <h3>Lý thuyết trọng tâm</h3>
+        <ul class="feature-list">
+          <li>Cơ sở dữ liệu là tập hợp dữ liệu có tổ chức để dễ lưu trữ, cập nhật và khai thác.</li><li>Bảng gồm các trường (field) và bản ghi (record).</li><li>Khóa chính giúp phân biệt duy nhất mỗi bản ghi.</li><li>Truy vấn giúp lọc, sắp xếp và khai thác dữ liệu theo yêu cầu.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Ghi nhớ nhanh</h3>
+        <div class="callout">Gợi ý: Có thể có bảng HOC_SINH với các trường mã học sinh, họ tên, lớp, ngày sinh...; mã học sinh nên là khóa chính vì không trùng.</div>
+      </div>
+      <div class="card">
+        <h3>Ví dụ minh hoạ</h3>
+        <p>Hãy mô tả cơ sở dữ liệu quản lí học sinh gồm tên bảng, các trường chính và chỉ ra trường nào nên làm khóa chính.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="so-do">
+  <div class="container">
+    <div class="section-title"><h2>Sơ đồ tư duy hệ thống kiến thức</h2><p>Bạn có thể thay bằng ảnh sơ đồ tư duy thật hoặc file PDF sơ đồ.</p></div>
+    <div class="panel">
+      <h3>Sơ đồ gợi ý</h3>
+      <div class="notice">CSDL → Bảng → Trường/Bản ghi → Khóa chính → Truy vấn/Khai thác dữ liệu.</div>
+    </div>
+  </div>
+</section>
+
+<section id="cau-hoi">
+  <div class="container">
+    <div class="section-title"><h2>Câu hỏi luyện nhanh</h2><p>Một số câu hỏi giúp học sinh tự kiểm tra mức độ nắm kiến thức của chuyên đề.</p></div>
+    <div class="cards">
+      <div class="card"><h3>Câu hỏi 1</h3><p>Field và record khác nhau thế nào?</p></div><div class="card"><h3>Câu hỏi 2</h3><p>Vì sao bảng cần khóa chính?</p></div><div class="card"><h3>Câu hỏi 3</h3><p>Truy vấn dữ liệu dùng để làm gì?</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title"><h2>Bài luyện tập và đáp án</h2><p>Mỗi chuyên đề nên có bài vận dụng ngắn và phần giải thích để học sinh tự học hiệu quả hơn.</p></div>
+    <div class="cards">
+      <div class="card"><h3>Bài luyện tập</h3><p>Hãy mô tả cơ sở dữ liệu quản lí học sinh gồm tên bảng, các trường chính và chỉ ra trường nào nên làm khóa chính.</p></div>
+      <div class="card"><h3>Đáp án / gợi ý</h3><p>Gợi ý: Có thể có bảng HOC_SINH với các trường mã học sinh, họ tên, lớp, ngày sinh...; mã học sinh nên là khóa chính vì không trùng.</p></div>
+      <div class="card"><h3>Mở rộng</h3><p>Bạn có thể tải file Word chứa mẫu thiết kế bảng, bài tập truy vấn hoặc đáp án.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="upload">
+  <div class="container">
+    <div class="section-title"><h2>Tải nội dung Word lên</h2><p>Khu vực dành cho giáo viên/quản trị cập nhật bài học hoặc đề cương theo chuyên đề.</p></div>
+    <div class="panel">
+      <div class="upload-box">
+        <div><b>Chọn tệp Word</b> cho chuyên đề: Chủ đề 5: Cơ sở dữ liệu</div>
+        <input type="file" accept=".doc,.docx">
+        <p class="small">Bản tĩnh hiện mới mô phỏng giao diện tải lên. Để lưu thật, cần tích hợp backend hoặc Google Apps Script.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div><h3>Chủ đề 5: Cơ sở dữ liệu</h3><p>Chuyên đề giúp học sinh hiểu khái niệm cơ sở dữ liệu, bảng, trường, bản ghi, khóa và các thao tác khai thác dữ liệu.</p></div>
+    <div><h4>Điều hướng</h4><p><a href="index.html">Trang chủ</a></p><p><a href="#video">Video</a></p><p><a href="#tom-tat">Tóm tắt</a></p></div>
+    <div><h4>Ghi chú</h4><p class="small">Có thể thay bằng nội dung thật của SGK, bài giảng, sơ đồ tư duy, câu hỏi và file tải về.</p></div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

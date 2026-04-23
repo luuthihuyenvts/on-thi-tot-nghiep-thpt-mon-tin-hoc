@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giáo viên / Quản trị - Tri Thức Số</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-wrap">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">TS</span>
+      <span><strong>Tri Thức Số</strong><small>Giáo viên / Quản trị</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="luyen-thi.html">Luyện thi</a>
+      <a href="#tong-quan">Tổng quan</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section" id="tong-quan">
+  <div class="container">
+    <div class="section-head">
+      <h2>Giáo viên / Quản trị</h2>
+      <p>Trang này bổ sung cho website hiện có các công cụ quản lí nội dung ôn thi, đăng bài học, video, sơ đồ tư duy, thêm câu hỏi/đề thi và theo dõi kết quả học sinh.</p>
+    </div>
+    <div class="metric-grid">
+      <div class="metric-card"><strong id="metricLessons">12</strong><span>Bài học / nội dung</span></div>
+      <div class="metric-card"><strong id="metricVideos">21</strong><span>Video / sơ đồ tư duy</span></div>
+      <div class="metric-card"><strong id="metricQuestions">140</strong><span>Câu hỏi hiện có</span></div>
+      <div class="metric-card"><strong id="metricStudents">0</strong><span>Dữ liệu học sinh mẫu</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="container admin-grid">
+    <aside class="admin-sidebar">
+      <h3>Danh mục quản trị</h3>
+      <p class="admin-subtle">Chọn mục thao tác.</p>
+      <div class="admin-menu">
+        <button class="active" data-tab="tab-content">Quản lí nội dung ôn thi</button>
+        <button data-tab="tab-posts">Đăng bài học / video / sơ đồ tư duy</button>
+        <button data-tab="tab-questions">Thêm câu hỏi trắc nghiệm</button>
+        <button data-tab="tab-exams">Thêm đề thi</button>
+        <button data-tab="tab-progress">Theo dõi tiến độ học sinh</button>
+      </div>
+    </aside>
+
+    <div>
+      <div class="admin-panel tab-pane" id="tab-content">
+        <span class="badge-soft">Quản lí nội dung ôn thi</span>
+        <h3>Danh sách chuyên đề</h3>
+        <table class="admin-table">
+          <thead><tr><th>Chuyên đề</th><th>Nội dung</th><th>Trạng thái</th><th>Ghi chú</th></tr></thead>
+          <tbody id="contentTable"></tbody>
+        </table>
+      </div>
+
+      <div class="admin-panel tab-pane hidden" id="tab-posts">
+        <span class="badge-soft">Đăng bài học, video, sơ đồ tư duy</span>
+        <h3>Thêm tài nguyên học tập</h3>
+        <form class="admin-form" id="postForm">
+          <div><label>Loại nội dung</label><select id="postType"><option>Bài học</option><option>Video</option><option>Sơ đồ tư duy</option><option>Tài liệu PDF</option></select></div>
+          <div><label>Chuyên đề</label><select id="postTopic"></select></div>
+          <div class="full"><label>Tiêu đề</label><input id="postTitle" type="text"></div>
+          <div class="full"><label>Mô tả ngắn</label><textarea id="postDesc"></textarea></div>
+          <div class="full"><label>Liên kết video / tài liệu</label><input id="postLink" type="text"></div>
+          <div class="full"><label>Tải tệp Word / PDF minh họa</label><div class="file-drop"><input id="postFile" type="file" accept=".doc,.docx,.pdf,.png,.jpg,.jpeg"><div id="postFileInfo" class="small" style="margin-top:10px">Chưa chọn tệp.</div></div></div>
+          <div class="full admin-actions"><button type="submit" class="btn primary">Lưu nội dung</button><button type="button" class="btn light" id="resetPostForm">Làm mới</button></div>
+        </form>
+        <table class="admin-table">
+          <thead><tr><th>Loại</th><th>Tiêu đề</th><th>Chuyên đề</th><th>Liên kết</th></tr></thead>
+          <tbody id="postsTable"></tbody>
+        </table>
+      </div>
+
+      <div class="admin-panel tab-pane hidden" id="tab-questions">
+        <span class="badge-soft">Thêm câu hỏi trắc nghiệm</span>
+        <h3>Tạo câu hỏi mới</h3>
+        <form class="admin-form" id="questionForm">
+          <div><label>Chuyên đề</label><select id="questionTopic"></select></div>
+          <div><label>Mức độ</label><select id="questionLevel"><option>Nhận biết</option><option>Thông hiểu</option><option>Vận dụng</option></select></div>
+          <div class="full"><label>Nội dung câu hỏi</label><textarea id="questionTextInput"></textarea></div>
+          <div><label>Đáp án A</label><input id="optA" type="text"></div>
+          <div><label>Đáp án B</label><input id="optB" type="text"></div>
+          <div><label>Đáp án C</label><input id="optC" type="text"></div>
+          <div><label>Đáp án D</label><input id="optD" type="text"></div>
+          <div><label>Đáp án đúng</label><select id="questionAnswer"><option>A</option><option>B</option><option>C</option><option>D</option></select></div>
+          <div class="full"><label>Giải thích</label><textarea id="questionExplain"></textarea></div>
+          <div class="full admin-actions"><button type="submit" class="btn primary">Thêm câu hỏi</button><button type="button" class="btn light" id="resetQuestionForm">Làm mới</button></div>
+        </form>
+        <table class="admin-table">
+          <thead><tr><th>Chuyên đề</th><th>Câu hỏi</th><th>Đáp án</th><th>Mức độ</th></tr></thead>
+          <tbody id="questionsTable"></tbody>
+        </table>
+      </div>
+
+      <div class="admin-panel tab-pane hidden" id="tab-exams">
+        <span class="badge-soft">Thêm đề thi</span>
+        <h3>Tạo đề thi / bộ câu hỏi luyện</h3>
+        <form class="admin-form" id="examFormAdmin">
+          <div><label>Tên đề</label><input id="examTitle" type="text"></div>
+          <div><label>Loại đề</label><select id="examMode"><option>Đề tổng hợp</option><option>Đề theo chủ đề</option><option>Đề ôn tập nhanh</option></select></div>
+          <div><label>Chuyên đề áp dụng</label><select id="examTopic"></select></div>
+          <div><label>Số câu</label><input id="examCount" type="number" min="5" value="20"></div>
+          <div><label>Thời gian (phút)</label><input id="examTime" type="number" min="5" value="20"></div>
+          <div><label>Đối tượng</label><input id="examAudience" type="text"></div>
+          <div class="full"><label>Mô tả / hướng dẫn</label><textarea id="examDesc"></textarea></div>
+          <div class="full admin-actions"><button type="submit" class="btn primary">Lưu đề thi</button><button type="button" class="btn light" id="resetExamForm">Làm mới</button></div>
+        </form>
+        <table class="admin-table">
+          <thead><tr><th>Tên đề</th><th>Loại</th><th>Số câu</th><th>Thời gian</th><th>Đối tượng</th></tr></thead>
+          <tbody id="examsTable"></tbody>
+        </table>
+      </div>
+
+      <div class="admin-panel tab-pane hidden" id="tab-progress">
+        <span class="badge-soft">Theo dõi tiến độ và thống kê kết quả học sinh</span>
+        <h3>Bảng theo dõi mẫu</h3>
+        <form class="admin-form" id="studentForm">
+          <div><label>Họ tên học sinh</label><input id="studentName" type="text"></div>
+          <div><label>Lớp</label><input id="studentClass" type="text"></div>
+          <div><label>Số bài đã học</label><input id="studentLessons" type="number" min="0" value="5"></div>
+          <div><label>Số lần luyện</label><input id="studentAttempts" type="number" min="0" value="3"></div>
+          <div><label>Tỉ lệ đúng (%)</label><input id="studentScore" type="number" min="0" max="100" value="70"></div>
+          <div><label>Chủ đề còn yếu</label><select id="studentWeak"></select></div>
+          <div class="full admin-actions"><button type="submit" class="btn primary">Thêm học sinh</button><button type="button" class="btn light" id="loadLocalQuizData">Lấy lịch sử làm bài trên máy này</button></div>
+        </form>
+        <table class="admin-table">
+          <thead><tr><th>Họ tên</th><th>Lớp</th><th>Bài đã học</th><th>Lượt luyện</th><th>Tỉ lệ đúng</th><th>Chủ đề yếu</th></tr></thead>
+          <tbody id="studentsTable"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="question-bank.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
